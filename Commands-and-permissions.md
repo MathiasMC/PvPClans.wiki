@@ -72,8 +72,8 @@
 > `permission` - only players with a specific permission node will see the message.
 
 > `/pvpclans coins <player> (+/-)<amount>`<br>
-> `pvpclans.admin.xp`<br>
-> Description: Adds/removes/sets XP to a player.
+> `pvpclans.admin.coins`<br>
+> Description: Adds/removes/sets Coins to a player.
 
 > `/pvpclans xp <player> (+/-)<amount>`<br>
 > `pvpclans.admin.xp`<br>
