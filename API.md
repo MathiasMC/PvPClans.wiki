@@ -1,4 +1,5 @@
  * [Getting the instance](#Getting-the-instance)
+ * [Methods](#Methods)
  * [ClanPlayer](#ClanPlayer)
  * [Clan](#Clan)
  * [ClanStats](#ClanStats)
@@ -27,7 +28,15 @@
 
 You can get the api by using
 ```java
-ClanAPI api = ClanAPI.getInstance();
+ClanAPI clanAPI = ClanAPI.getInstance();
+```
+
+# Methods
+
+```java
+clanAPI.getClanPlayer(UUID);
+clanAPI.getClan(clanID);
+clanAPI.getClans();
 ```
 
 # ClanPlayer
