@@ -53,7 +53,7 @@ saveAsync();
 This class holds all information about the clan and can be created or get by using
 
 ```java
-Clan clan = clanPlayer.getClan();
+Clan clan = clanPlayer.getClan(); # hasClan();
 
 getID();
 getName();
