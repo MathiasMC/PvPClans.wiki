@@ -28,6 +28,7 @@
 
 You can get the api by using
 ```java
+import me.MathiasMC.PvPClans.api.ClanAPI;
 ClanAPI clanAPI = ClanAPI.getInstance();
 ```
 
