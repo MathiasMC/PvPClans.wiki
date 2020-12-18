@@ -69,7 +69,6 @@ setName(String);
 setPrefix(String);
 setLeader(UUID);
 setModerators(List<UUID>);
-setMembers(List<UUID>);
 setLevel(long);
 setMaxMembers(long);
 setTimeStamp();
