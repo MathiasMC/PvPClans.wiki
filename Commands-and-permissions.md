@@ -20,6 +20,34 @@
 > `pvpclans.player.help`<br>
 > Description: Opens help page.
 
+> `/pvpclans create <name>`<br>
+> `pvpclans.player.create`<br>
+> Description: Create a new clan.
+
+> `/pvpclans invite <player>`<br>
+> `pvpclans.player.invite`<br>
+> Description: Invite a player to your clan.
+
+> `/pvpclans accept <player>`<br>
+> `pvpclans.player.accept`<br>
+> Description: Accept a clan invite.
+
+> `/pvpclans leave`<br>
+> `pvpclans.player.leave`<br>
+> Description: Leave the clan, you are in.
+
+> `/pvpclans deny <player>`<br>
+> `pvpclans.player.deny`<br>
+> Description: Deny a invite.
+
+> `/pvpclans kick <player>`<br>
+> `pvpclans.player.kick`<br>
+> Description: Kick a player.
+
+> `/pvpclans delete`<br>
+> `pvpclans.player.delete`<br>
+> Description: Delete your clan.
+
 ## Admin commands
 
 > `pvpclans.admin.*`<br>
