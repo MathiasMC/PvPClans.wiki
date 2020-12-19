@@ -6,4 +6,8 @@
 
 * [ClanAPI](https://github.com/MathiasMC/PvPClans/wiki/ClanAPI)
 
-  * [Clan](https://github.com/MathiasMC/PvPClans/wiki/ClanAPI-Clan)
+  * [ClanPlayer](https://github.com/MathiasMC/PvPClans/wiki/ClanAPI-Clan)
+  * [Clan](https://github.com/MathiasMC/PvPClans/wiki/ClanAPI-ClanPlayer)
+  * [ClanStats](https://github.com/MathiasMC/PvPClans/wiki/ClanAPI-ClanStats)
+  * [Events](https://github.com/MathiasMC/PvPClans/wiki/ClanAPI-Events)
+    * [ClanAcceptEvent](https://github.com/MathiasMC/PvPClans/wiki/ClanAPI-ClanAcceptEvent)
