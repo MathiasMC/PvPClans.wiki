@@ -5,13 +5,13 @@ ClanStats clanStats = clan.getStats(UUID);
 
 getUniqueId();
 getCoins();
-isShare();
+isShareCoins();
 getXp();
 getKills();
 getDeaths();
 
 setCoins(long);
-setShare(boolean);
+setShareCoins(boolean);
 setXp(long);
 setKills(long);
 setDeaths(long);
