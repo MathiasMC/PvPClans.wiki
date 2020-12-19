@@ -11,6 +11,7 @@
   * [Stats](https://github.com/MathiasMC/PvPClans/wiki/ClanAPI-Stats)
   * [Events](https://github.com/MathiasMC/PvPClans/wiki/ClanAPI-Events)
     * [ClanAcceptEvent](https://github.com/MathiasMC/PvPClans/wiki/ClanAPI-ClanAcceptEvent)
+    * [ClanAddCoinsEvent](https://github.com/MathiasMC/PvPClans/wiki/ClanAPI-ClanAddCoinsEvent)
     * [ClanAddXpEvent](https://github.com/MathiasMC/PvPClans/wiki/ClanAPI-ClanAddXpEvent)
     * [ClanCreateEvent](https://github.com/MathiasMC/PvPClans/wiki/ClanAPI-ClanCreateEvent)
     * [ClanDeleteEvent](https://github.com/MathiasMC/PvPClans/wiki/ClanAPI-ClanDeleteEvent)
