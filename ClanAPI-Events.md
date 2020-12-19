@@ -1,4 +1,4 @@
- * [ClanAcceptEvent](#ClanAcceptEvent)
+ * [ClanAcceptEvent](https://github.com/MathiasMC/PvPClans/wiki/ClanAPI-ClanAcceptEvent)
  * [ClanAddCoinsEvent](#ClanAddCoinsEvent)
  * [ClanAddXpEvent](#ClanAddXpEvent)
  * [ClanCreateEvent](#ClanCreateEvent)
