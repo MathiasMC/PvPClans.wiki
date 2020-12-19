@@ -4,7 +4,6 @@ This class holds all information about the player in the clan and can be created
 ClanStats clanStats = clan.getStats(UUID);
 
 getUniqueId();
-getClan();
 getCoins();
 isShare();
 getXp();
