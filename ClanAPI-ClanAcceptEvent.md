@@ -2,7 +2,7 @@
 ```java
 Takes two "ClanPlayer", first one is the player to add, last is the clan player
 
-ClanAcceptEvent clanAcceptEvent = new ClanAcceptEvent(toAdd, clanPlayer, clan);
+ClanAcceptEvent clanAcceptEvent = new ClanAcceptEvent(toAdd, clanPlayer);
 clanAcceptEvent.execute();
 
 @EventHandler
