@@ -1,5 +1,3 @@
-# ClanPlayer
-
 This class holds clan information about the player and can be created or get by using
 
 ```java
