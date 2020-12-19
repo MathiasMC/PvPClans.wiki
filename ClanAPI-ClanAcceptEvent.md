@@ -3,6 +3,18 @@
 Takes two "ClanPlayer", first one is the player to add, last is the clan player
 
 ClanAcceptEvent clanAcceptEvent = new ClanAcceptEvent(toAdd, clanPlayer, clan);
+clanAcceptEvent.execute();
 
+@EventHandler
+public void onAccept(ClanAcceptEvent e) {
+  switch (e.getResponse()) {
+  case LIMIT:
+
+    break;
+  case SUCCESS:
+
+    break;
+  }
+}
 
 ```
