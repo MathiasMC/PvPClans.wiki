@@ -4,6 +4,6 @@
 
 * [PlaceholderAPI](https://github.com/MathiasMC/PvPClans/wiki/PlaceholderAPI)
 
-* [API](https://github.com/MathiasMC/PvPClans/wiki/API)
+* [ClanAPI](https://github.com/MathiasMC/PvPClans/wiki/ClanAPI)
 
-  * [Clan](https://github.com/MathiasMC/PvPClans/wiki/API-Clan)
+  * [Clan](https://github.com/MathiasMC/PvPClans/wiki/ClanAPI-Clan)
