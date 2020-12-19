@@ -6,7 +6,7 @@ ClanCreateEvent clanCreateEvent = new ClanCreateEvent(clanPlayer, name);
 clanCreateEvent.execute();
 
 @EventHandler
-public void onAdd(ClanCreateEvent e) {
+public void onEvent(ClanCreateEvent e) {
   switch (e.getResponse()) {
   case EXISTS:
 
