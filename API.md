@@ -73,6 +73,7 @@ getModerators();
 getMembers();
 getLevel();
 getMaxMembers();
+getPerk(String);
 getTimeStamp();
 
 setName(String);
@@ -90,6 +91,9 @@ addModerator(UUID);
 removeModerator(UUID);
 addMember(UUID);
 removeMember(UUID);
+addPerk(String, long);
+removePerk(String);
+hasPerk(String);
 getStats(UUID);
 requestSave();
 getCoins();
