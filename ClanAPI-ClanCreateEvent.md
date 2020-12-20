@@ -2,7 +2,7 @@
 ```java
 Takes one "ClanPlayer", name of the clan
 
-ClanCreateEvent clanCreateEvent = new ClanCreateEvent(clanPlayer, name);
+ClanCreateEvent clanCreateEvent = new ClanCreateEvent(clanPlayer, name, cost);
 clanCreateEvent.execute();
 
 @EventHandler
@@ -12,6 +12,9 @@ public void onEvent(ClanCreateEvent e) {
 
     break;
   case NAME:
+
+    break;
+  case ENOUGH:
 
     break;
   case SUCCESS:
