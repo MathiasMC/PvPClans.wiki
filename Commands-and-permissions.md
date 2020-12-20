@@ -48,6 +48,10 @@
 > `pvpclans.player.delete`<br>
 > Description: Delete your clan.
 
+> `/pvpclans chat <text>`<br>
+> `pvpclans.player.chat`<br>
+> Description: Use clan chat.
+
 ## Admin commands
 
 > `pvpclans.admin.*`<br>
