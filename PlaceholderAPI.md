@@ -14,6 +14,9 @@ To use this you must install plugin [PlaceholderAPI](https://www.spigotmc.org/re
 > `%pvpclans_coins%`<br>
 > Description: Return player coins.
 
+> `%pvpclans_player_coins%`<br>
+> Description: Return player coins. (Only used until in a clan used to require coins to create a new clan.)
+
 > `%pvpclans_xp%`<br>
 > Description: Return player xp.
 
