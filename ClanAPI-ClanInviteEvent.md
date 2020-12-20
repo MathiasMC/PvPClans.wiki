@@ -7,7 +7,14 @@ clanInviteEvent.execute();
 
 @EventHandler
 public void onEvent(ClanInviteEvent e) {
+  switch (e.getResponse()) {
+  case LIMIT:
 
+    break;
+  case SUCCESS:
+
+    break;
+  }
 }
 
 ```
