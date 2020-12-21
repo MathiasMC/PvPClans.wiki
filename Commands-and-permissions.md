@@ -16,6 +16,10 @@
 > `pvpclans.player.*`<br>
 > Description: Access to all player commands.
 
+> `/pvpclans`<br>
+> `pvpclans.player.clan`<br>
+> Description: Opens clan gui.
+
 > `/pvpclans help`<br>
 > `pvpclans.player.help`<br>
 > Description: Opens help page.
