@@ -87,7 +87,7 @@
 > `pvpclans.admin.xp`<br>
 > Description: Adds/removes/sets XP to a player.
 
-> `/pvpclans perk add <player> <perk> <number>`<br>
+> `/pvpclans perk add <player> <perk> <number>, <number>`<br>
 > `pvpclans.admin.perk`<br>
 > Description: Add a perk to player clan.
 
