@@ -6,6 +6,7 @@
 You can create a new perk by creating a new class for the perk
 
 import me.MathiasMC.PvPClans.api.Perk;
+import me.MathiasMC.PvPClans.data.ClanPlayer;
 import org.bukkit.Material;
 import org.bukkit.inventory.ItemStack;
 
@@ -32,6 +33,14 @@ public class TestPerk extends Perk {
     @Override
     public List<String> getLore() {
         return Arrays.asList(" ", "Lore", " ");
+    }
+
+    @Override
+    public String onRequest(ClanPlayer clanPlayer, String placeholder) {
+        if (placeholder.equals("test")) {
+            return "Value";
+        }
+        return null;
     }
 }
 ```
