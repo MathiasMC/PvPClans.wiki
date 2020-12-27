@@ -47,6 +47,9 @@ To use this you must install plugin [PlaceholderAPI](https://www.spigotmc.org/re
 > `%pvpclans_clan_max_members%`<br>
 > Description: Return max members.
 
+> `%pvpclans_clan_time%`<br>
+> Description: Return time last seen.
+
 > `%pvpclans_share%`<br>
 > Description: Return Yes or No, if player share coins.
 
