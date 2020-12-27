@@ -11,6 +11,7 @@
   * [Player](https://github.com/MathiasMC/PvPClans/wiki/ClanAPI-Player)
   * [Clan](https://github.com/MathiasMC/PvPClans/wiki/ClanAPI-Clan)
   * [Stats](https://github.com/MathiasMC/PvPClans/wiki/ClanAPI-Stats)
+  * [Perk](https://github.com/MathiasMC/PvPClans/wiki/ClanAPI-Perk)
   * [Events](https://github.com/MathiasMC/PvPClans/wiki/ClanAPI-Events)
     * [ClanAcceptEvent](https://github.com/MathiasMC/PvPClans/wiki/ClanAPI-ClanAcceptEvent)
     * [ClanAddCoinsEvent](https://github.com/MathiasMC/PvPClans/wiki/ClanAPI-ClanAddCoinsEvent)
