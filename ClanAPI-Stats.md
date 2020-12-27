@@ -1,7 +1,7 @@
 This class holds all information about the player in the clan and can be created or get by using
 
 ```java
-ClanStats clanStats = clan.getStats(UUID);
+ClanStats clanStats = clanPlayer.getStats();
 
 getUniqueId();
 getCoins();
