@@ -13,7 +13,8 @@ clanAPI.getClanPlayer(UUID);
 Returns: ClanPlayer of the player
 
 clanAPI.getClan(clanID);
-Returns: Clan of the clan id
+clanAPI.getClan(UUID);
+Returns: Clan of the clan ID/UUID
 
 clanAPI.getClans()
 Returns: List of all clans Map<Long, Clan>
