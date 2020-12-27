@@ -55,40 +55,40 @@ To use this you must install plugin [PlaceholderAPI](https://www.spigotmc.org/re
 
 > `%pvpclans_top_<number>_kills%`<br>
 > Description: Returns top clan kills.<br>
-> `number` is 1-10.
+> `number` is 1-15.
 
 > `%pvpclans_top_<number>_kills_clan%`<br>
 > Description: Returns clan name that has the top.<br>
-> `number` is 1-10.
+> `number` is 1-15.
 
 > `%pvpclans_top_<number>_deaths%`<br>
 > Description: Returns top clan deaths.<br>
-> `number` is 1-10.
+> `number` is 1-15.
 
 > `%pvpclans_top_<number>_deaths_clan%`<br>
 > Description: Returns clan name that has the top.<br>
-> `number` is 1-10.
+> `number` is 1-15.
 
 > `%pvpclans_top_<number>_xp%`<br>
 > Description: Returns top clan xp.<br>
-> `number` is 1-10.
+> `number` is 1-15.
 
 > `%pvpclans_top_<number>_xp_clan%`<br>
 > Description: Returns clan name that has the top.<br>
-> `number` is 1-10.
+> `number` is 1-15.
 
 > `%pvpclans_top_<number>_level%`<br>
 > Description: Returns top clan level.<br>
-> `number` is 1-10.
+> `number` is 1-15.
 
 > `%pvpclans_top_<number>_level_clan%`<br>
 > Description: Returns clan name that has the top.<br>
-> `number` is 1-10.
+> `number` is 1-15.
 
 > `%pvpclans_top_<number>_coins%`<br>
 > Description: Returns top clan coins.<br>
-> `number` is 1-10.
+> `number` is 1-15.
 
 > `%pvpclans_top_<number>_coins_clan%`<br>
 > Description: Returns clan name that has the top.<br>
-> `number` is 1-10.
+> `number` is 1-15.
