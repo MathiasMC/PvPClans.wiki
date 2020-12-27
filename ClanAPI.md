@@ -9,8 +9,20 @@ ClanAPI clanAPI = ClanAPI.getInstance();
 # Methods
 
 ```java
-clanAPI.getClanPlayer(UUID); # ClanPlayer
-clanAPI.getClan(clanID); # Clan
-clanAPI.getClans() # Map<Long, Clan>
-clanAPI.getPlayerHead(UUID); # ItemStack
+clanAPI.getClanPlayer(UUID);
+Returns: ClanPlayer of the player
+
+clanAPI.getClan(clanID);
+Returns: Clan of the clan id
+
+clanAPI.getClans()
+Returns: List of all clans Map<Long, Clan>
+
+clanAPI.getPlayerHead(UUID);
+Returns: ItemStack of a player head
+
+clanAPI.createClan(ClanPlayer, name);
+Returns: false if already have a clan.
+
+clanAPI.deleteClan(Clan);
 ```
