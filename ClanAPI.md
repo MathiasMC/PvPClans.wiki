@@ -1,3 +1,10 @@
+ * [Perks](#Perks)
+   * [If clan has perk](#If-clan-has-perk)
+   * [Register](#Register-perk)
+   * [Messages](#Perk-messages)
+   * [Change values](#Change-values)
+   * [Examples](https://github.com/MathiasMC/PvPClans/tree/master/src/main/java/me/MathiasMC/PvPClans/perks)
+
 # Getting the instance
 
 You can get the api by using
@@ -51,37 +58,14 @@ Clan clan = clanPlayer.getClan();
 # Perks
 ```java
 /*
- * Check if clan has perk
- * A perk has always 3 values
- * /pvpclans perk add <player> <perk> value[0] value[1]
- * And value[3] is 1 or 0 if active but you can check with isPerkActive
- */
-
-@EventHandler
-public void onEvent(PlayerJoinEvent e) {
-
-  Player player = e.getPlayer();
-
-  UUID uuid = player.getUniqueId();
-
-  Clan clan = clanAPI.getClan(uuid);
-
-  if (clan == null) return;
-
-  String identifier = "identifier";
-
-  if (!clan.hasPerk(identifier)) return;
-
-  if (!clan.isPerkActive(identifier)) return;
-
-  int[] value = clan.getPerk(identifier);
-
-  player.sendMessage("You have perk " + identifier + " with values " + value[0] + ", " + value[1]);
-}
-```
-
-```java
-/*
+ *
+ * You dont need to create a class only if you want it to show up in the gui system and command, store values with config file
+ * You can check and change values with:
+ * clan.addPerk(identifier, 1, 1, true);
+ * clan.hasPerk(identifier)
+ * clan.isPerkActive(identifier)
+ * int[] value = clan.getPerk(identifier);
+ * 
  * Add your own perk
  * Make a new class and register on enable
  * onRequest has always 2 placeholders as standard {value}, {enabled}
@@ -148,8 +132,91 @@ public class TestPerk extends Perk {
         return null;
     }
 }
+```
 
+### Register perk
+```java
 TestPerk testPerk = new TestPerk();
 
 testPerk.register();
+```
+
+### If clan has perk
+```java
+/*
+ * Check if clan has perk
+ * A perk has always 3 values
+ * /pvpclans perk add <player> <perk> value[0] value[1]
+ * And value[3] is 1 or 0 if active but you can check with isPerkActive
+ */
+
+@EventHandler
+public void onEvent(PlayerJoinEvent e) {
+
+  Player player = e.getPlayer();
+
+  UUID uuid = player.getUniqueId();
+
+  Clan clan = clanAPI.getClan(uuid);
+
+  if (clan == null) return;
+
+  String identifier = "identifier";
+
+  if (!clan.hasPerk(identifier)) return;
+
+  if (!clan.isPerkActive(identifier)) return;
+
+  int[] value = clan.getPerk(identifier);
+
+  player.sendMessage("You have perk " + identifier + " with values " + value[0] + ", " + value[1]);
+}
+```
+
+### Perk messages
+```java
+/*
+ * If you want to add messages for the default /pvpclans perk add <player> <perk> <number> <number>
+ * Like perk was upgraded you can this to the perk class
+ */
+@Override
+public List < String > getLeader() {
+  return Collections.singletonList("pvpclans message {player} &7[&6&lLeader Info&7] &f&l» &7Perk ( &cExplosive Arrow &7) is now upgraded.");
+}
+
+@Override
+public List < String > getModerator() {
+  return Collections.singletonList("pvpclans message {player} &7[&6&lModerator Info&7] &f&l» &7Perk ( &cExplosive Arrow &7) is now upgraded.");
+}
+
+@Override
+public List < String > getMember() {
+  return Collections.singletonList("pvpclans message {player} &7[&6&lMember Info&7] &f&l» &7Perk ( &cExplosive Arrow &7) is now upgraded.");
+}
+
+@Override
+public List < String > getLeaderRemove() {
+  return Collections.singletonList("pvpclans message {player} &7[&6&lLeader Info&7] &f&l» &7You have lost perk ( &cExplosive Arrow &7)");
+}
+
+@Override
+public List < String > getModeratorRemove() {
+  return Collections.singletonList("pvpclans message {player} &7[&6&lModerator Info&7] &f&l» &7You have lost perk ( &cExplosive Arrow &7)");
+}
+
+@Override
+public List < String > getMemberRemove() {
+  return Collections.singletonList("pvpclans message {player} &7[&6&lMember Info&7] &f&l» &7You have lost perk ( &cExplosive Arrow &7)");
+}
+```
+
+## Change values
+```java
+/*
+ * Change perk values
+ *
+ * true or false if enabled when adding values to the perk
+ *
+ */
+clan.addPerk(identifier, 1, 1, true);
 ```
