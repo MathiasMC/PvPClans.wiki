@@ -27,3 +27,129 @@ Returns: false if already have a clan.
 
 clanAPI.deleteClan(Clan);
 ```
+
+# Getting a clan
+```java
+/*
+ * You can get a clan by using:
+ * Returns null if has no clan
+ */
+
+By ID:
+Clan clan = clanAPI.getClan(clanID);
+
+By UUID:
+Clan clan = clanAPI.getClan(UUID);
+
+By ClanPlayer:
+ClanPlayer clanPlayer = clanAPI.getClanPlayer(UUID);
+
+Clan clan = clanPlayer.getClan();
+
+```
+
+# Perks
+```java
+/*
+ * Check if clan has perk
+ * A perk has always 3 values
+ * /pvpclans perk add <player> <perk> value[0] value[1]
+ * And value[3] is 1 or 0 if active but you can check with isPerkActive
+ */
+
+@EventHandler
+public void onEvent(PlayerJoinEvent e) {
+
+  Player player = e.getPlayer();
+
+  UUID uuid = player.getUniqueId();
+
+  Clan clan = clanAPI.getClan(uuid);
+
+  if (clan == null) return;
+
+  String identifier = "identifier";
+
+  if (!clan.hasPerk(identifier)) return;
+
+  if (!clan.isPerkActive(identifier)) return;
+
+  int[] value = clan.getPerk(identifier);
+
+  player.sendMessage("You have perk " + identifier + " with values " + value[0] + ", " + value[1]);
+}
+```
+
+```java
+/*
+ * Add your own perk
+ * Make a new class and register on enable
+ * onRequest has always 2 placeholders as standard {value}, {enabled}
+ * Placeholder: {test}
+ *
+ * The class also have other methods like getConfig, getFile, saveConfig
+ * setupConfig
+ * where you can store values or options for the perk
+ */
+
+import me.MathiasMC.PvPClans.api.Perk;
+import me.MathiasMC.PvPClans.data.ClanPlayer;
+import org.bukkit.Material;
+import org.bukkit.inventory.ItemStack;
+
+import java.util.Arrays;
+import java.util.List;
+
+public class TestPerk extends Perk {
+
+    @Override
+    public String getIdentifier() {
+        return "perk-name";
+    }
+
+    @Override
+    public ItemStack getItemStack() {
+        return new ItemStack(Material.IRON_SWORD);
+    }
+
+    @Override
+    public String getName() {
+        return "Name of item";
+    }
+
+    @Override
+    public List<String> getLore() {
+        return Arrays.asList(" ", "Lore", " ", "&8> &7Enabled {enabled}", " ");
+    }
+
+    @Override
+    public void setupConfig() {
+        /*
+         * getConfig().set("path", "value");
+         * saveConfig();
+         * Not required only called once, when file is created perks/identifier.yml
+         */
+    }
+
+    @Override
+    public String onRequest(ClanPlayer clanPlayer, String placeholder) {
+        if (placeholder.equals("test")) {
+            return "Value";
+        }
+        /*
+         * Example for explosive arrow
+         */
+        if (placeholder.equals("damage_min")) {
+            return String.valueOf(getConfig().getDouble(clanPlayer.getClan().getPerk(getIdentifier())[1] + ".damage.min", 1));
+        }
+        if (placeholder.equals("damage_max")) {
+            return String.valueOf(getConfig().getDouble(clanPlayer.getClan().getPerk(getIdentifier())[1] + ".damage.max", 1));
+        }
+        return null;
+    }
+}
+
+TestPerk testPerk = new TestPerk();
+
+testPerk.register();
+```
