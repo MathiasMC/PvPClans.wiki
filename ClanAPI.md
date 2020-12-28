@@ -165,7 +165,10 @@ public void onEvent(PlayerJoinEvent e) {
 
   if (!clan.hasPerk(identifier)) return;
 
-  if (!clan.isPerkActive(identifier)) return;
+  if (!clan.isPerkActive(identifier)) {
+    player.sendMessage("Your perk " + identifier + " is not active");
+    return;
+  }
 
   int[] value = clan.getPerk(identifier);
 
